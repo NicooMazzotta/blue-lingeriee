@@ -1,0 +1,130 @@
+INDEX:
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blue lingeriee - Lencería Exclusiva</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Estilos -->
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1 class="logo">blue lingeriee</h1>
+        <p class="hero-description">
+          Descubre la elegancia y sensualidad en cada pieza de nuestra exclusiva
+          colección. Lencería diseñada para realzar tu belleza natural con el
+          máximo confort y sofisticación.
+        </p>
+      </div>
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="productos">
+      <div class="container">
+        <div class="section-title">
+          <h2>Colección Destacada</h2>
+          <p class="section-subtitle">
+            Una selección cuidadosa de nuestras piezas más elegantes, diseñadas
+            para cada momento especial de tu vida.
+          </p>
+        </div>
+
+        <div class="loading" id="loading">
+          <i class="fas fa-spinner"></i>
+          Cargando productos...
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <div class="catalog-button">
+          <a href="#" class="btn-catalog" onclick="showCatalogMessage()">
+            <i class="fas fa-shopping-bag"></i> Ver Catálogo Completo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <script></script>
+  </body>
+</html>
+
+CSS: * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family:
+"Segoe UI", Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333;
+overflow-x: hidden; } /* Hero Section */ .hero { height: 100vh; background:
+linear-gradient(rgba(2, 39, 138, 0.9), rgba(2, 39, 138, 0.7)),
+url("https://acdn-us.mitiendanube.com/stores/876/598/products/20240624_124930-25d633c9099e99bd7017194167538390-1024-1024.jpg");
+background-size: cover; background-position: center; display: flex; align-items:
+center; justify-content: center; text-align: center; position: relative; }
+.hero-content { z-index: 2; max-width: 850px; padding: 2rem; animation:
+apareceDesdeAbajo 1.5s ease-out; } .logo { font-size: 4rem; font-weight: 300;
+color: white; margin-bottom: 1rem; text-shadow: 4px 4px 8px rgba(0, 0, 0,
+0.911); letter-spacing: 3px; } .hero-description { font-size: 1.3rem; color:
+#f8f9ff; margin-bottom: 2rem; font-weight: 300; line-height: 1.8; }
+.scroll-indicator { position: absolute; bottom: 2rem; left: 50%; transform:
+translateX(-50%); color: white; animation: float 2s infinite; }
+.scroll-indicator i { font-size: 3rem; } /* Products Section */
+.products-section { padding: 5rem 2rem; background: linear-gradient(135deg,
+#e5e9fa 0%, #ffffff 100%); } .container { max-width: 1200px; margin: 0 auto; }
+.section-title { text-align: center; margin-bottom: 3rem; } .section-title h2 {
+font-size: 2.5rem; color: #02278a; margin-bottom: 1rem; font-weight: 300; }
+.section-subtitle { color: #5a5656; font-size: 1.1rem; max-width: 600px; margin:
+0 auto; } .products-grid { display: grid; grid-template-columns:
+repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+.product-card { background: white; border-radius: 15px; overflow: hidden;
+box-shadow: 0 10px 30px rgba(2, 39, 138, 0.1); transition: all 0.3s ease;
+position: relative; } .product-card:hover { transform: translateY(-10px)
+!important; box-shadow: 0 20px 40px rgba(2, 39, 138, 0.15); } .product-image {
+height: 250px; background: linear-gradient(45deg, #f0f2ff, #e8ecff); display:
+flex; align-items: center; justify-content: center; position: relative;
+overflow: hidden; } .product-image::before { content: ""; position: absolute;
+width: 80%; height: 80%; background: linear-gradient( 135deg, rgba(2, 39, 138,
+0.1), rgba(2, 39, 138, 0.05) ); border-radius: 50%; animation: pulse 3s
+ease-in-out infinite; } .product-image i { font-size: 3rem; color: #02278a;
+z-index: 2; } .product-info { padding: 1.5rem; } .product-name { font-size:
+1.2rem; font-weight: 600; color: #02278a; margin-bottom: 0.5rem; }
+.product-description { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+.product-price { font-size: 1.1rem; font-weight: 700; color: #02278a; }
+.catalog-button { text-align: center; margin-top: 3rem; } .btn-catalog {
+display: inline-block; background: linear-gradient(135deg, #02278a, #0a3cb8);
+color: white; padding: 1rem 2.5rem; text-decoration: none; border-radius: 50px;
+font-size: 1.1rem; font-weight: 600; transition: all 0.3s ease; box-shadow: 0
+10px 30px rgba(2, 39, 138, 0.3); } .btn-catalog:hover { transform:
+translateY(-3px); box-shadow: 0 15px 35px rgba(2, 39, 138, 0.4); background:
+linear-gradient(135deg, #0a3cb8, #1248c9); } /* Animations */ @keyframes
+apareceDesdeAbajo { from { opacity: 0; transform: translateY(70px); } to {
+opacity: 1; transform: translateY(0); } } @keyframes float { 0%, 100% {
+transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%)
+translateY(-15px); } } @keyframes pulse { 0% { transform: scale(0.8); opacity:
+0.3; } 50% { transform: scale(1); opacity: 0.1; } 100% { transform: scale(0.8);
+opacity: 0.3; } } /* Responsive Design */ @media (max-width: 768px) { .logo {
+font-size: 2.5rem; } .hero-description { font-size: 1.1rem; } .section-title h2
+{ font-size: 2rem; } .products-grid { grid-template-columns: 1fr; } } /* Smooth
+scrolling */ html { scroll-behavior: smooth; } JAVAscript: // Smooth scroll para
+el indicador de scroll document .querySelector(".scroll-indicator")
+.addEventListener("click", function () {
+document.querySelector(".products-section").scrollIntoView({ behavior: "smooth",
+}); }); // Función para mostrar mensaje del catálogo function
+showCatalogMessage() { alert( "¡Próximamente! El catálogo completo estará
+disponible en una página dedicada con todas nuestras colecciones." ); } //
+Animación de aparición de las tarjetas al hacer scroll const observerOptions = {
+threshold: 0.1, rootMargin: "0px 0px -50px 0px", }; const observer = new
+IntersectionObserver(function (entries) { entries.forEach((entry) => { if
+(entry.isIntersecting) { entry.target.style.opacity = "1";
+entry.target.style.transform = "translateY(0)"; } }); }, observerOptions); //
+Aplicar animación a las tarjetas de producto
+document.addEventListener("DOMContentLoaded", function () { const productCards =
+document.querySelectorAll(".product-card"); productCards.forEach((card) => {
+card.style.opacity = "0"; card.style.transform = "translateY(20px)";
+card.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+observer.observe(card); }); });
